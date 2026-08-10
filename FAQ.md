@@ -13,4 +13,4 @@ macOS (desktop orb, TUI, Web UI), Linux (TUI, Web UI). Node.js 22+ required.
 Yes. The voice layer sits in front of your agent; your context, permissions, and tooling stay untouched.
 
 **Can I customize the desktop orb?**
-Since v1.7.0, orb skins are decoupled and custom skins can be imported via QWEN_AUDIO_ORB_SKIN.
+Since v1.7.0, orb skins are decoupled. The import accepts Codex pet packages (pet.json + spritesheet), so every pet from the community gallery legeling/awesome-codex-pet works as an orb skin. Custom skins can also be configured via QWEN_AUDIO_ORB_SKIN.
