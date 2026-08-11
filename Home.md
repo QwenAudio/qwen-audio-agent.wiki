@@ -14,7 +14,7 @@ qwen-audio-agent is an open-source voice frontend for coding agents. It listens,
 
 ## Get started
 
-Install: npm install -g qwen-audio-agent (Node.js 22+), then run qwenaudio config (DashScope API key + backend choice), then qwenaudio tui to start talking. Interfaces: macOS floating orb (custom skins since v1.7.0), TUI, and Web UI.
+Install: npm install -g qwen-audio-agent (Node.js 22+), then run qwenaudio config (DashScope API key + backend choice), then qwenaudio tui to start talking. Interfaces: macOS floating orb (custom skins since v1.7.0), TUI, and Web UI (English interface since v1.8.1).
 
 ## Supported backends (ACP)
 
