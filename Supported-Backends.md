@@ -13,5 +13,6 @@ qwen-audio-agent connects to coding agents through ACP stdio. Verified backends:
 | Kimi CLI | built-in |
 | CodeBuddy | built-in |
 | qwen-code | built-in |
+| DeepSeek Harness (experimental) | dsh + dsh-acp-demo adapter |
 
 Any ACP-capable agent can be added. Run `qwenaudio config` to pick your backend.
